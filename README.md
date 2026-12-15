@@ -3,7 +3,7 @@
 > **Build custom Manager.io extensions in minutes — no API knowledge required.**
 > Explore any endpoint, inspect its schema, and generate a complete AI prompt that produces a ready-to-install extension.
 
-![Version](https://img.shields.io/badge/version-1.1-blue)
+![Version](https://img.shields.io/badge/version-1.2-blue)
 ![Platform](https://img.shields.io/badge/platform-Manager.io-orange)
 ![Type](https://img.shields.io/badge/type-Single%20HTML%20File-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
@@ -107,11 +107,15 @@ Click the **🔒 Secure** badge in the top bar to inspect the active layer live.
 
 This tool is **free forever**. If you'd rather have a production-ready extension designed, built, and tested for your specific workflow, custom development is available.
 
-**→ [ksl1816.github.io/ksl-solution-site](https://ksl1816.github.io/ksl-solution-site/)**
+**→ [kslsolutions.net](https://kslsolutions.net/)**
 
 ---
 
 ## Changelog
+
+### v1.2 — 2026-12-15 (design only)
+- **New look for the opening page:** when the link is opened outside Manager.io (in a normal browser tab), the install steps now use the KSL Solutions standard design. The steps, the Copy Link button and the WhatsApp help are the same. Nothing changes inside Manager.io.
+- **Website link updated:** the "Visit Our Website" button and this README now point to kslsolutions.net.
 
 ### v1.1 — 2026-12-14 (link only)
 - **New:** the opening page (shown when the link is opened outside the program) now links to kslsolutions.net. Nothing else changed.

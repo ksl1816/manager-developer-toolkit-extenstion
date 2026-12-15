@@ -12,7 +12,7 @@
 ═══════════════════════════════════════════════════ -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; frame-ancestors *; form-action 'none'; base-uri 'self';">
 <meta name="referrer" content="no-referrer">
-<title>Prompt Builder for Manager.io Extensions — v1.1</title>
+<title>Prompt Builder for Manager.io Extensions — v1.2</title>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* ═══════════════════════════════════════════════
@@ -1344,6 +1344,46 @@ pre::-webkit-scrollbar-track{background:transparent}
   .topbar-meta{display:none}
 }
 </style>
+<style>
+/* ══ KSL kit v1 — opening page, guide, footer (KSL Portal theme) ══ */
+.kk{--k-bg:#F6F8FB;--k-card:#fff;--k-ink:#1c2430;--k-mute:#6b7685;--k-line:#e2e7ee;--k-brand:#1F56B3;--k-brand-soft:#EAF1FD;--k-ok:#0F8A5F;--k-r:10px;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--k-ink)}
+.kk a{color:var(--k-brand);text-decoration:none;font-weight:600}
+.kk a:hover{text-decoration:underline}
+.kk-logo{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:6px;background:var(--k-brand);color:#fff;font-weight:800;font-size:12px;flex:0 0 auto}
+.kk-ico{width:13px;height:13px;fill:currentColor;vertical-align:-2px;flex:0 0 auto}
+/* opening page */
+.kk-ov{position:fixed;inset:0;z-index:10000;display:none;background:var(--k-bg);padding:20px 14px;overflow-y:auto}
+.kk-ov.show,.kk-ov.on{display:block}
+.kk-card{background:var(--k-card);border:1px solid var(--k-line);border-radius:var(--k-r);max-width:600px;margin:0 auto;overflow:hidden}
+.kk-top{display:flex;align-items:center;gap:8px;padding:12px 18px;border-bottom:1px solid var(--k-line);font-size:13px;font-weight:700}
+.kk-top .kk-site{margin-left:auto;font-size:12px}
+.kk-body{padding:18px}
+.kk-title{font-size:18px;font-weight:800;margin:0 0 4px}
+.kk-sub{font-size:13px;color:var(--k-mute);line-height:1.55;margin:0 0 14px}
+.kk-steps{display:flex;flex-direction:column;border:1px solid var(--k-line);border-radius:var(--k-r);overflow:hidden;margin-bottom:14px}
+.kk-step{display:flex;gap:12px;align-items:flex-start;padding:11px 13px;border-top:1px solid var(--k-line)}
+.kk-step:first-child{border-top:0}
+.kk-num{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--k-brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800}
+.kk-st{font-size:13.5px;font-weight:700;margin-bottom:3px}
+.kk-sd{font-size:12.5px;color:var(--k-mute);line-height:1.6}
+.kk-sd b{color:var(--k-ink)}
+.kk-linkrow{display:flex;gap:8px;margin-top:8px}
+.kk-link{flex:1;min-width:0;padding:8px 10px;border-radius:7px;border:1px solid var(--k-line);background:var(--k-bg);color:var(--k-ink);font-size:12px;font-family:ui-monospace,Consolas,monospace}
+.kk-copy{flex:0 0 auto;padding:8px 14px;border-radius:7px;border:0;background:var(--k-brand);color:#fff;font-size:12px;font-weight:700;cursor:pointer;font-family:inherit}
+.kk-copy.copied{background:var(--k-ok)}
+.kk-acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.kk-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:7px;border:1px solid var(--k-line);background:var(--k-card);color:var(--k-ink)!important;font-size:12.5px;font-weight:700;text-decoration:none!important}
+.kk-btn.primary{background:var(--k-brand);border-color:var(--k-brand);color:#fff!important}
+.kk-dismiss{display:block;margin:12px auto 0;padding:7px 14px;border-radius:7px;border:1px solid var(--k-line);background:var(--k-card);color:var(--k-mute);font-size:12px;font-weight:600;cursor:pointer;font-family:inherit}
+.kk-legal{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;align-items:center;padding:10px 18px;border-top:1px solid var(--k-line);background:var(--k-bg);font-size:11.5px;color:var(--k-mute)}
+.kk-legal a{color:var(--k-mute);font-weight:600}
+[data-theme="dark"] .kk{--k-bg:#141414;--k-card:#1c1c1c;--k-ink:#e6e6e6;--k-mute:#b3b3b3;--k-line:#363636;--k-brand:#5ba4e8;--k-brand-soft:#1d3247;--k-ok:#5fd08d}
+[data-theme="dark"] .kk-btn.primary,[data-theme="dark"] .kk-copy,[data-theme="dark"] .kk-num,[data-theme="dark"] .kk-logo{color:#0d1524!important}
+.kk-ov h2{border:0;background:none}
+#installOverlay.kk-ov{align-items:flex-start;justify-content:center}
+#installOverlay>.kk-card{width:100%}
+/* ══ end KSL opening page ══ */
+</style>
 </head>
 <body>
 
@@ -1351,55 +1391,49 @@ pre::-webkit-scrollbar-track{background:transparent}
      Shown instead of everything else when this page is opened directly in
      a browser tab (not embedded inside Manager.io as an extension iframe).
      Detected via window.self !== window.top. ══ -->
-<div class="install-overlay" id="installOverlay">
-  <div class="install-modal">
-    <div class="install-header">
-      <div class="install-icon">🧩</div>
-      <div class="install-title">This is a Manager.io Extension</div>
-      <div class="install-sub">You're viewing this page directly in a browser — it only works when installed inside Manager.io. Follow the steps below to add it.</div>
-    </div>
-    <div class="install-body">
-      <div class="install-steps">
-        <div class="install-step">
-          <span class="install-step-num">1</span>
-          <div>
-            <div class="install-step-title">Open Manager.io</div>
-            <div class="install-step-desc">Open your business, go to the <strong>Settings</strong> tab, and select <strong>Extensions</strong> (on newer versions there's also a top-level Extensions icon in the main navigation).</div>
-          </div>
+<div class="kk-ov kk" id="installOverlay" style="display:none">
+  <div class="kk-card">
+    <div class="kk-top"><span class="kk-logo">K</span>KSL Solutions<a class="kk-site" href="https://kslsolutions.net/" target="_blank" rel="noopener">kslsolutions.net</a></div>
+    <div class="kk-body">
+    <h2 class="kk-title">KSL Developer Toolkit — Manager.io extension</h2>
+    <p class="kk-sub">You're viewing this page directly in a browser — it only works when installed inside Manager.io. Follow the steps below to add it.</p>
+    <div class="kk-steps">
+      <div class="kk-step">
+        <span class="kk-num">1</span>
+        <div>
+          <div class="kk-st">Open Manager.io</div>
+          <div class="kk-sd">Open your business, go to the <b>Settings</b> tab, and select <b>Extensions</b> (on newer versions there's also a top-level Extensions icon in the main navigation).</div>
         </div>
-        <div class="install-step">
-          <span class="install-step-num">2</span>
-          <div>
-            <div class="install-step-title">Click "New Extension"</div>
-            <div class="install-step-desc">This opens a form for adding a custom extension.</div>
-          </div>
+      </div>
+      <div class="kk-step">
+        <span class="kk-num">2</span>
+        <div>
+          <div class="kk-st">Click "New Extension"</div>
+          <div class="kk-sd">This opens a form for adding a custom extension.</div>
         </div>
-        <div class="install-step">
-          <span class="install-step-num">3</span>
-          <div>
-            <div class="install-step-title">Fill in the details</div>
-            <div class="install-step-desc">
-              <strong>Name:</strong> KSL Developer Toolkit (or anything recognizable)<br>
-              <strong>Endpoint:</strong> the link below — copy it exactly
-            </div>
-            <div class="install-link-row">
-              <input type="text" class="install-link-input" id="installLinkInput" readonly>
-              <button type="button" class="install-copy-btn" id="installCopyBtn">Copy Link</button>
-            </div>
-          </div>
+      </div>
+      <div class="kk-step">
+        <span class="kk-num">3</span>
+        <div>
+          <div class="kk-st">Fill in the details</div>
+          <div class="kk-sd"><b>Name:</b> KSL Developer Toolkit (or anything recognizable)<br> <b>Endpoint:</b> the link below — copy it exactly</div>
+          <div class="kk-linkrow"><input type="text" class="kk-link" id="installLinkInput" readonly><button type="button" class="kk-copy" id="installCopyBtn">Copy Link</button></div>
         </div>
-        <div class="install-step">
-          <span class="install-step-num">4</span>
-          <div>
-            <div class="install-step-title">Set the Placement</div>
-            <div class="install-step-desc">Manager will show a dropdown of valid pages — pick wherever you want this toolkit's iframe to appear, then Save. It'll load right away — no sign-up or account needed.</div>
-          </div>
+      </div>
+      <div class="kk-step">
+        <span class="kk-num">4</span>
+        <div>
+          <div class="kk-st">Set the Placement</div>
+          <div class="kk-sd">Manager will show a dropdown of valid pages — pick wherever you want this toolkit's iframe to appear, then Save. It'll load right away — no sign-up or account needed.</div>
         </div>
       </div>
     </div>
-    <div class="install-footer">
-      Need help? <a href="https://wa.me/923458696636?text=Hi%20KSL%2C%20I%20need%20help%20installing%20the%20Developer%20Toolkit%20extension." target="_blank" rel="noopener">Message us on WhatsApp</a> · <a href="https://kslsolutions.net/" target="_blank" rel="noopener">kslsolutions.net</a>
+    <div class="kk-acts">
+      <a class="kk-btn primary" href="https://wa.me/923458696636?text=Hi%20KSL%2C%20I%20need%20help%20installing%20the%20Developer%20Toolkit%20extension." target="_blank" rel="noopener"><svg class="kk-ico" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a14 14 0 0 1-1.5-.5c-2.6-1.1-4.3-3.7-4.5-3.9-.1-.2-1-1.4-1-2.6s.6-1.8.9-2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.2.1.3 0 .5l-.3.5c-.1.2-.3.3-.1.6.2.3.7 1.1 1.5 1.8 1 .9 1.9 1.2 2.2 1.3.2.1.4.1.6-.1l.9-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3 0 .2 0 .7-.2 1.2z"/></svg>Help on WhatsApp</a>
+      <a class="kk-btn" href="https://kslsolutions.net/" target="_blank" rel="noopener"><svg class="kk-ico" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm7.9 9h-3a15.6 15.6 0 0 0-1.2-5.5A8 8 0 0 1 19.9 11zM12 4c.9 1.2 1.9 3.5 2.1 7H9.9C10.1 7.5 11.1 5.2 12 4zM4.1 13h3c.2 2.1.6 4 1.2 5.5A8 8 0 0 1 4.1 13zm3-2h-3a8 8 0 0 1 4.2-5.5A15.6 15.6 0 0 0 7.1 11zM12 20c-.9-1.2-1.9-3.5-2.1-7h4.2c-.2 3.5-1.2 5.8-2.1 7zm4.2-1.5c.6-1.5 1-3.4 1.2-5.5h3a8 8 0 0 1-4.2 5.5z"/></svg>Visit kslsolutions.net</a>
     </div>
+    </div>
+    <div class="kk-legal"><span>Free Manager.io extension by KSL Solutions</span><a href="https://kslsolutions.net/privacy.html" target="_blank" rel="noopener"><svg class="kk-ico" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3z"/></svg> Privacy</a><span>© KSL Solutions</span></div>
   </div>
 </div>
 
@@ -1413,7 +1447,7 @@ pre::-webkit-scrollbar-track{background:transparent}
   </div>
   <div class="topbar-divider"></div>
   <div class="topbar-meta">
-    <span class="version-badge">v1.1</span>
+    <span class="version-badge">v1.2</span>
     <span class="readonly-badge">GET · Read-Only</span>
     <span class="security-badge" onclick="openSecurityModal()" title="View active security checks">
       <span class="security-badge-icon">🔒</span>
@@ -1896,7 +1930,7 @@ Load an endpoint first, then click Generate."></textarea>
   </div><!-- /guide-body -->
 
   <div class="guide-footer">
-    <span class="guide-footer-note">Prompt Builder for Manager.io Extensions · v1.1 · GET (Read-Only)</span>
+    <span class="guide-footer-note">Prompt Builder for Manager.io Extensions · v1.2 · GET (Read-Only)</span>
     <button class="btn-guide-close" onclick="closeGuide()">✓ Got it, close</button>
   </div>
 
@@ -1948,7 +1982,7 @@ Load an endpoint first, then click Generate."></textarea>
         Visit our website to see our work, explore our services, and reach out through our contact form. We typically reply within one business day — no commitment.
       </div>
       <div class="hire-contact-links">
-        <a href="https://ksl1816.github.io/ksl-solution-site/" target="_blank" rel="noopener" class="hire-link primary">
+        <a href="https://kslsolutions.net/" target="_blank" rel="noopener" class="hire-link primary">
           🌐 Visit Our Website
         </a>
       </div>
@@ -2046,7 +2080,7 @@ Load an endpoint first, then click Generate."></textarea>
 
   <div class="sec-footer">
     <span>All checks run client-side, in your browser</span>
-    <span>v1.1</span>
+    <span>v1.2</span>
   </div>
 
 </div><!-- /sec-modal -->
