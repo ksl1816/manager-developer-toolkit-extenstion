@@ -3,7 +3,7 @@
 > **Build custom Manager.io extensions in minutes — no API knowledge required.**
 > Explore any endpoint, inspect its schema, and generate a complete AI prompt that produces a ready-to-install extension.
 
-![Version](https://img.shields.io/badge/version-1.0-blue)
+![Version](https://img.shields.io/badge/version-1.1-blue)
 ![Platform](https://img.shields.io/badge/platform-Manager.io-orange)
 ![Type](https://img.shields.io/badge/type-Single%20HTML%20File-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
@@ -108,6 +108,13 @@ Click the **🔒 Secure** badge in the top bar to inspect the active layer live.
 This tool is **free forever**. If you'd rather have a production-ready extension designed, built, and tested for your specific workflow, custom development is available.
 
 **→ [ksl1816.github.io/ksl-solution-site](https://ksl1816.github.io/ksl-solution-site/)**
+
+---
+
+## Changelog
+
+### v1.1 — 2026-12-14 (link only)
+- **New:** the opening page (shown when the link is opened outside the program) now links to kslsolutions.net. Nothing else changed.
 
 ---
 
