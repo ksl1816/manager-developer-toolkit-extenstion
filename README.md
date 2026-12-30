@@ -3,7 +3,7 @@
 > **Build custom Manager.io extensions in minutes — no API knowledge required.**
 > Explore any endpoint, inspect its schema, and generate a complete AI prompt that produces a ready-to-install extension.
 
-![Version](https://img.shields.io/badge/version-1.2-blue)
+![Version](https://img.shields.io/badge/version-1.2.1-blue)
 ![Platform](https://img.shields.io/badge/platform-Manager.io-orange)
 ![Type](https://img.shields.io/badge/type-Single%20HTML%20File-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
@@ -52,7 +52,7 @@ A single-file extension that runs inside Manager.io. It turns the Manager.io API
 Manager.io → **Settings → Extensions → Add New Extension** → paste URL:
 
 ```
-https://ksl1816.github.io/manager-extension-toolkit/
+https://ksl1816.github.io/manager-developer-toolkit-extenstion/
 ```
 
 **2. Use it**
@@ -113,6 +113,11 @@ This tool is **free forever**. If you'd rather have a production-ready extension
 
 ## Changelog
 
+### v1.2.1 — 2026-12-30 (README and version number only)
+- **Fixed:** the install link under Quick Start pointed to an old address. It now shows the real link, `https://ksl1816.github.io/manager-developer-toolkit-extenstion/`.
+- **Added:** the KSL Solutions website, kslsolutions.net, under Author.
+- **Version:** the version shown in the extension is now v1.2.1. Nothing else changed in the extension.
+
 ### v1.2 — 2026-12-15 (design only)
 - **New look for the opening page:** when the link is opened outside Manager.io (in a normal browser tab), the install steps now use the KSL Solutions standard design. The steps, the Copy Link button and the WhatsApp help are the same. Nothing changes inside Manager.io.
 - **Website link updated:** the "Visit Our Website" button and this README now point to kslsolutions.net.
@@ -131,5 +136,7 @@ MIT — free to use, modify, and distribute.
 ## Author
 
 **ksl1816** — [github.com/ksl1816](https://github.com/ksl1816)
+
+**Website:** [kslsolutions.net](https://kslsolutions.net/) — KSL Solutions, custom Manager.io extensions and support
 
 *Contributions, bug reports, and feature suggestions welcome.*
